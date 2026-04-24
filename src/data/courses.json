@@ -1,0 +1,96 @@
+{
+  "users": [
+    { "id": "u3", "name": "Gaki Palden", "email": "gaki@student.com", "role": "student" },
+    { "id": "u1", "name": "Tashi Dorji", "email": "tashi@student.com", "role": "student" },
+    { "id": "u2", "name": "Choki Wangchuk", "email": "choki@student.com", "role": "student" },
+    { "id": "i1", "name": "Dr. Emily Thompson", "email": "emily@school.edu", "role": "instructor" },
+    { "id": "i2", "name": "James Wilson", "email": "james@school.edu", "role": "instructor" },
+    { "id": "a1", "name": "Admin User", "email": "admin@school.edu", "role": "admin" }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Advanced React Patterns",
+      "instructor": "Dr. Emily Thompson",
+      "instructorId": "i1",
+      "description": "Master Render Props, HOCs, Compound Components and modern hooks patterns used in production codebases.",
+      "syllabus": ["Render Props deep dive", "Higher-Order Components", "Compound Components", "Custom hooks library", "Performance & memoization"],
+      "enrolledStudents": ["u1", "u2", "u3"],
+      "progress": 65,
+      "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&h=400&fit=crop",
+      "category": "Engineering",
+      "duration": "8 weeks",
+      "level": "Advanced"
+    },
+    {
+      "id": "c2",
+      "title": "UX Design Fundamentals",
+      "instructor": "James Wilson",
+      "instructorId": "i2",
+      "description": "Build intuition for user-centered design through research, wireframing, prototyping and usability testing.",
+      "syllabus": ["Design thinking", "User research", "Wireframing", "Prototyping with Figma", "Usability testing"],
+      "enrolledStudents": ["u1"],
+      "progress": 20,
+      "thumbnail": "/ux-ui.webp",
+      "category": "Design",
+      "duration": "6 weeks",
+      "level": "Beginner"
+    },
+    {
+      "id": "c3",
+      "title": "TypeScript for Teams",
+      "instructor": "Dr. Emily Thompson",
+      "instructorId": "i1",
+      "description": "Scale your codebase with confident types, generics, conditional types and strong API contracts.",
+      "syllabus": ["Type system basics", "Generics", "Conditional & mapped types", "Module architecture", "Migrating large codebases"],
+      "enrolledStudents": ["u2"],
+      "progress": 0,
+      "thumbnail": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&h=400&fit=crop",
+      "category": "Engineering",
+      "duration": "5 weeks",
+      "level": "Intermediate"
+    },
+    {
+      "id": "c4",
+      "title": "Data Visualization with D3",
+      "instructor": "James Wilson",
+      "instructorId": "i2",
+      "description": "Turn raw datasets into compelling, interactive stories with D3.js and modern SVG techniques.",
+      "syllabus": ["SVG fundamentals", "Scales & axes", "Interactive charts", "Geographic maps", "Animation"],
+      "enrolledStudents": ["u3"],
+      "progress": 40,
+      "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+      "category": "Data",
+      "duration": "7 weeks",
+      "level": "Intermediate"
+    },
+    {
+      "id": "c5",
+      "title": "Product Strategy Essentials",
+      "instructor": "Dr. Emily Thompson",
+      "instructorId": "i1",
+      "description": "Frameworks for discovery, prioritization and roadmap planning that ship outcomes, not features.",
+      "syllabus": ["Discovery", "JTBD framework", "Prioritization", "Roadmapping", "Outcome metrics"],
+      "enrolledStudents": ["u1", "u3"],
+      "progress": 10,
+      "thumbnail": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+      "category": "Business",
+      "duration": "4 weeks",
+      "level": "Beginner"
+    },
+    {
+      "id": "c6",
+      "title": "Modern CSS & Tailwind",
+      "instructor": "James Wilson",
+      "instructorId": "i2",
+      "description": "Layout, color systems, container queries, and a utility-first workflow that scales.",
+      "syllabus": ["Box model deep dive", "Grid & Flex", "Container queries", "Design tokens", "Tailwind in production"],
+      "enrolledStudents": [],
+      "progress": 0,
+      "thumbnail": "/css.jpg",
+      "category": "Design",
+      "duration": "3 weeks",
+      "level": "Beginner"
+    }
+  ]
+}
